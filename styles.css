@@ -1,13 +1,16 @@
 .site-header {
     background-color: lightpink;
+    padding-left: 20px;
 }
 
 .site-main {
     background-color: mediumslateblue;
+    padding-left: 20px;
 }
 
 .site-footer {
     background-color:cornflowerblue;
+    padding-left: 20px;
 }
 
 .site-style {
